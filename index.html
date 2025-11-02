@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photographer’s Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">
+      <h1><span class="accent">PHOTOGRAPHER'S</span> PORTFOLIO</h1>
+      <p>JOHN SMITH</p>
+    </div>
+    <div class="header-icons">
+      <!-- Выпадающее меню -->
+      <div class="dropdown">
+        <a href="#" class="tooltip">
+            <img src="images/icon-menu.png" alt="menu">
+        </a>
+        <div class="dropdown-content">
+          <a href="index.html">Главная</a>
+          <a href="about.html">Обо мне</a>
+          <a href="gallery.html">Галерея</a>
+          <a href="contact.html">Контакты</a>
+          <a href="portfolio.html">Портфолио</a>
+        </div>
+      </div>
+      
+      <a href="index.html" class="tooltip">
+        <img src="images/icon-home.png" alt="home">
+        <span class="tooltip-text">
+          <div class="tooltip-title">Домой</div>
+          <div class="tooltip-desc">Вернуться на главную страницу</div>
+        </span>
+      </a>
+      <a href="contact.html" class="tooltip">
+        <img src="images/icon-contact.png" alt="contact">
+        <span class="tooltip-text">
+          <div class="tooltip-title">Контакты</div>
+          <div class="tooltip-desc">Свяжитесь со мной</div>
+        </span>
+      </a>
+      <a href="gallery.html" class="tooltip">
+        <img src="images/gallery.png" alt="gallery">
+        <span class="tooltip-text">
+          <div class="tooltip-title">Галерея</div>
+          <div class="tooltip-desc">Посмотрите мои лучшие работы</div>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <main class="main-layout">
+    <div class="left-side">
+        <nav class="sidebar">
+            <a href="index.html" class="nav-item active">MAIN PAGE</a>
+            <a href="about.html" class="nav-item">ABOUT ME</a>
+            <a href="gallery.html" class="nav-item">GALLERY</a>
+            <a href="contact.html" class="nav-item">CONTACTS</a>
+        </nav>
+        <div class="photo-section">
+            <div class="main-photo">
+                <img src="images/castle.jpg" alt="Castle">
+            </div>
+
+            <div class="photo-slider">
+            <button class="slider-btn prev">&#10094;</button>
+                <div class="slider-frame">
+                    <div class="slider-track">
+                    <img src="images/photo1.jpg" alt="а">
+                    <img src="images/photo2.jpg" alt="п">
+                    <img src="images/photo3.jpg" alt="р">
+                    <img src="images/photo4.jpg" alt="о">
+                    <img src="images/photo5.jpg" alt="л">
+                    <img src="images/cat.jpg" alt="д">
+                    <img src="images/stop.jpg" alt="т">
+                    <img src="images/sunflower.jpg" alt="и">
+                </div>
+            </div>
+            <button class="slider-btn next">&#10095;</button>
+        </div>
+    </div>
+</div>
+
+    <section class="right-side">
+      <article class="info-block">
+        <h2>WELCOME TO MY WEBSITE!</h2>
+        <div class="info-content">
+            <img src="images/men.jpg" alt="portrait">
+            <div class="text-content">
+                <p>Lorem ipsum quaeque eripuit probatus id usu, nec ea docendi verterem, quando tempor et mei. Lorem ipsum quaeque eripuit probatus id usu, nec ea docendi verterem, quando tempor et mei.</p>
+                <a href="#" class="tooltip tooltip-link">
+                    » read more
+                    <span class="tooltip-text">
+                        <div class="tooltip-title">Подробнее</div>
+                        <div class="tooltip-desc">Узнайте больше информации о фотографе и его творчестве</div>
+                    </span>
+                </a>
+            </div>
+        </div>
+      </article>
+
+      <article class="info-block">
+        <h2>LATEST EXHIBITIONS</h2>
+        <div class="info-content">
+            <img src="images/women.jpg" alt="portrait">
+            <div class="text-content">
+                <p>Eripuit probatus id usu, nec ea docendi verterem. Lorem ipsum quaeque eripuit probatus id usu, nec ea docendi verterem, quando tempor et mei. Lorem ipsum quaeque eripuit probatus id usu, nec ea docendi verterem, quando tempor et mei.</p>
+                <a href="#" class="tooltip tooltip-link">
+                    » read more
+                    <span class="tooltip-text">
+                        <div class="tooltip-title">Подробнее</div>
+                        <div class="tooltip-desc">Узнайте больше информации о выставках</div>
+                    </span>
+                </a>
+            </div>
+        </div>
+      </article>
+
+        <article class="info-block">
+            <h2>LAST ADDED PHOTOS</h2>
+            <div class="photo-gallery">
+                <div class="photo-left">
+                    <img src="images/dog.jpg" alt="Big vertical photo" class="tooltip">
+                </div>
+                <div class="photo-right">
+                    <img src="images/dog.jpg" alt="ф" class="tooltip">
+                    <img src="images/photo1.jpg" alt="ы" class="tooltip">
+                    <img src="images/photo2.jpg" alt="в" class="tooltip">
+                    <img src="images/photo3.jpg" alt="й" class="tooltip">
+                    <img src="images/photo4.jpg" alt="ц" class="tooltip">
+                    <img src="images/photo5.jpg" alt="у" class="tooltip">
+                </div>
+            </div>
+        </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2007 Photographer's Portfolio. All rights reserved</p>
+    <p>Terms Of Use | Privacy Policy</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
